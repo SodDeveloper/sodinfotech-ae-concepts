@@ -4,7 +4,7 @@ import Link from "next/link";
 import { Logo } from "@/components/brand/Logo";
 import { VideoLoop } from "@/components/media/VideoLoop";
 import { EnquiryForm } from "@/components/enquiry/EnquiryForm";
-import { brand, concepts, heroCopy, offices } from "@/lib/content";
+import { brand, concepts, heroCopy, offices, regionsLine } from "@/lib/content";
 
 export function Landing() {
   return (
@@ -36,7 +36,10 @@ export function Landing() {
               {c.n}
             </div>
             <div className="px-5 py-8 md:px-0 md:py-10">
-              <h2 className="font-clash text-4xl md:text-6xl">{c.title}</h2>
+              <p className="text-[11px] uppercase tracking-[0.22em] text-white/35">
+                {c.family === "desert" ? "Desert Futurism family" : "Standalone"}
+              </p>
+              <h2 className="mt-2 font-clash text-4xl md:text-6xl">{c.title}</h2>
               <p className="mt-4 max-w-sm text-sm leading-6 text-white/60">
                 {c.lede}
               </p>
@@ -48,7 +51,7 @@ export function Landing() {
               <VideoLoop
                 stem={c.video}
                 poster={c.poster}
-                hasWebm={c.n !== "03"}
+                hasWebm={c.hasWebm}
                 className="h-full w-full object-cover opacity-80 transition duration-500 group-hover:scale-[1.03] group-hover:opacity-100"
               />
             </div>
@@ -57,8 +60,9 @@ export function Landing() {
       </div>
 
       <section className="border-t border-white/10 px-5 py-16 md:px-8">
-        <h2 className="font-clash text-4xl md:text-5xl">Write to Meydan.</h2>
-        <p className="mt-4 max-w-md text-sm text-white/55">
+        <h2 className="font-clash text-4xl md:text-5xl">Write to us.</h2>
+        <p className="mt-4 max-w-md text-sm text-white/55">{regionsLine}</p>
+        <p className="mt-2 max-w-md text-sm text-white/55">
           Enquiry goes to SOD Support. Use the chat button if you would rather
           talk now.
         </p>
@@ -70,10 +74,8 @@ export function Landing() {
       <footer className="grid gap-6 px-5 py-12 text-sm text-white/50 md:grid-cols-3 md:px-8">
         {offices.map((o) => (
           <div key={o.city}>
-            <p className="font-clash text-xl text-white">
-              {o.city}
-            </p>
-            <p className="mt-2 max-w-xs text-[13px] leading-5">{o.address}</p>
+            <p className="font-clash text-xl text-white">{o.city}</p>
+            <p className="mt-2 max-w-xs text-[13px] leading-5">{o.country}</p>
           </div>
         ))}
       </footer>

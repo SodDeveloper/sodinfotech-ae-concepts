@@ -18,8 +18,12 @@ const shots = [
   { route: "/concept-1/", name: "c1-hero", scroll: 0 },
   { route: "/concept-1/", name: "c1-mid", scroll: 0.32 },
   { route: "/concept-2/", name: "c2-hero", scroll: 0 },
-  { route: "/concept-2/", name: "c2-skyline", pin: 0.6 },
+  { route: "/concept-2/", name: "c2-skyline", pin: ".c2-hero-pin", pinAt: 0.6 },
   { route: "/concept-2/", name: "c2-mid", scroll: 0.38 },
+  { route: "/concept-2b/", name: "c2b-hero", scroll: 0 },
+  { route: "/concept-2b/", name: "c2b-mid", scroll: 0.36 },
+  { route: "/concept-2c/", name: "c2c-hero", scroll: 0 },
+  { route: "/concept-2c/", name: "c2c-mid", scroll: 0.36 },
   { route: "/concept-3/", name: "c3-hero", scroll: 0 },
   { route: "/concept-3/", name: "c3-mid", scroll: 0.35 },
 ];
@@ -39,12 +43,15 @@ for (const vp of viewports) {
     await page.goto(url, { waitUntil: "domcontentloaded" });
     await new Promise((r) => setTimeout(r, 3500));
     if (shot.pin) {
-      await page.evaluate((p) => {
-        const pin = document.querySelector(".c2-hero-pin");
-        if (!pin) return;
-        const top = pin.getBoundingClientRect().top + window.scrollY;
-        window.scrollTo(0, top + pin.offsetHeight * p);
-      }, shot.pin);
+      await page.evaluate(
+        ({ sel, p }) => {
+          const pin = document.querySelector(sel);
+          if (!pin) return;
+          const top = pin.getBoundingClientRect().top + window.scrollY;
+          window.scrollTo(0, top + pin.offsetHeight * p);
+        },
+        { sel: shot.pin, p: shot.pinAt ?? 0.6 },
+      );
       await new Promise((r) => setTimeout(r, 1400));
     } else if (shot.scroll > 0) {
       await page.evaluate((p) => {

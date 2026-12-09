@@ -57,7 +57,7 @@ Taken from sodinfotech.com industry tiles, the Expert Medico article cover, and 
 | `public/stills/logistics.jpg` | `/wp-content/uploads/2025/03/Logistics-Supply-Chain.jpg` | |
 | `public/stills/sod-banner.jpg` | `/wp-content/uploads/2025/03/Main-Banner-01-scaled.jpg` | Homepage banner |
 | `public/stills/expert-medico.jpg` | Expert Medico article cover (Nov 2026) | **Only public Expert Medico visual.** No dashboard screenshots are published. |
-| `public/stills/grewal-partners.png` | `/wp-content/uploads/2026/10/grewal-partners-logo.png` | Client logo; alt text on the clients page is “Grewal & Partners Inc”. |
+| `public/stills/grewal-partners.png` | `/wp-content/uploads/2026/10/grewal-partners-logo.png` | Kept on disk; **not displayed** (no client names or logos on the concepts). |
 | `public/stills/sod-raqam-logo.png` | [erp.sodraqam.com/images/logo.png](https://erp.sodraqam.com/images/logo.png) | SOD Raqam product mark (black knocked to alpha) |
 | `public/stills/sod-raqam-logo-white.png` | [erp.sodraqam.com/images/logo-white.png](https://erp.sodraqam.com/images/logo-white.png) | Dark-mode mark from the same login |
 | `public/stills/sod-raqam-login.jpg` | Public login at erp.sodraqam.com/login | Live product face (demo banner as shown) |

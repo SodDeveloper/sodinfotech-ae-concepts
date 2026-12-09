@@ -10,7 +10,7 @@ import {
   type LeadPage,
 } from "@/lib/leads";
 
-type Tone = "dark" | "sand" | "paper";
+type Tone = "dark" | "sand" | "paper" | "dawn";
 
 const tones: Record<
   Tone,
@@ -52,6 +52,16 @@ const tones: Record<
     error: "border border-red-200 bg-red-50 p-3 text-sm text-red-800",
     ok: "border border-neutral-300 bg-white p-6 text-center",
     hint: "text-sm text-neutral-600",
+  },
+  dawn: {
+    label: "text-[12px] font-medium text-[#6b3414]",
+    field:
+      "w-full border border-[#8a5a32]/40 bg-[#f6ead8] px-4 py-3 text-sm text-[#1e140e] placeholder:text-[#2a1c12]/40 focus:border-[#8a4b1e] focus:outline-none",
+    button:
+      "mt-2 inline-flex items-center justify-center border border-[#6b3414] bg-[#6b3414] px-5 py-3 font-news text-lg text-[#f6ead8] disabled:opacity-60",
+    error: "border border-red-300 bg-red-50 p-3 text-sm text-red-800",
+    ok: "border border-[#8a5a32]/30 bg-[#f6ead8] p-6 text-center",
+    hint: "text-sm text-[#2a1c12]/65",
   },
 };
 

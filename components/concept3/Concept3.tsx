@@ -7,12 +7,14 @@ import { SiteChrome } from "@/components/nav/SiteChrome";
 import { PublicImg } from "@/components/media/PublicImg";
 import { EnquiryForm } from "@/components/enquiry/EnquiryForm";
 import {
-  clients,
+  clientNote,
   heroCopy,
   industries,
   offices,
+  partners,
   process,
   products,
+  regionsLine,
   services,
   stats,
 } from "@/lib/content";
@@ -99,7 +101,7 @@ export function Concept3() {
 
   return (
     <div className="c3-root bg-[#f4f1ea] text-[#161616]">
-      <SiteChrome tone="paper" active="3" />
+      <SiteChrome tone="paper" active="03" />
 
       <section className="px-5 pb-8 pt-32 md:px-12 md:pt-40">
         <p className="text-[12px] uppercase tracking-[0.28em] text-neutral-500">
@@ -179,17 +181,20 @@ export function Concept3() {
             </div>
           ))}
         </div>
-        <h2 className="mt-20 font-serif text-4xl">Clients named on the site</h2>
-        <ul className="mt-8 columns-1 text-[17px] leading-8 text-neutral-700 sm:columns-2">
-          {clients.map((c) => (
-            <li key={c}>{c}</li>
-          ))}
-        </ul>
+        <p className="mt-20 max-w-2xl font-serif text-2xl leading-snug text-neutral-700">
+          {regionsLine}
+        </p>
+        <p className="mt-4 text-sm uppercase tracking-[0.22em] text-neutral-500">
+          {partners.map((p) => p.name).join(" · ")}
+        </p>
+        <p className="mt-8 font-serif text-2xl">{clientNote}</p>
       </section>
 
       <section className="border-t border-neutral-300 px-5 py-28 md:px-12">
         <h2 className="font-serif text-6xl md:text-8xl">Write to us.</h2>
-        <p className="mt-6 max-w-md text-neutral-600">{offices[0].address}</p>
+        <p className="mt-6 max-w-md text-neutral-600">
+          {offices.map((o) => `${o.city}, ${o.country}`).join(" · ")}
+        </p>
         <p className="mt-3 max-w-md text-sm text-neutral-500">
           Enquiry goes to SOD Support. Use the chat button if you would rather
           talk now.
@@ -207,7 +212,9 @@ export function Concept3() {
           <span>Lenis smooth scroll · Instrument Serif · SOD mark, unaltered</span>
           <span>
             <Link href="/">Index</Link> / <Link href="/concept-1">01</Link> /{" "}
-            <Link href="/concept-2">02</Link>
+            <Link href="/concept-2">02</Link> /{" "}
+            <Link href="/concept-2b">02b</Link> /{" "}
+            <Link href="/concept-2c">02c</Link>
           </span>
         </div>
       </footer>

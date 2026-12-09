@@ -8,12 +8,14 @@ import { PublicImg } from "@/components/media/PublicImg";
 import { EnquiryForm } from "@/components/enquiry/EnquiryForm";
 import { publicPath } from "@/lib/paths";
 import {
-  clients,
+  clientNote,
   heroCopy,
   industries,
   offices,
+  partners,
   process,
   products,
+  regionsLine,
   services,
   stats,
   brand,
@@ -37,7 +39,7 @@ const LatticeScene = dynamic(
 export function Concept1() {
   return (
     <div className="c1-root bg-[#07090b] text-[#d7dde3]">
-      <SiteChrome tone="dark" active="1" />
+      <SiteChrome tone="dark" active="01" />
 
       <section className="relative min-h-[100svh] md:grid md:grid-cols-[minmax(0,0.92fr)_minmax(0,1.08fr)]">
         <div className="relative z-10 flex flex-col justify-end px-5 pb-12 pt-28 md:px-10 md:pb-16">
@@ -201,16 +203,14 @@ export function Concept1() {
 
       <section className="border-t border-white/10 px-5 py-24 md:px-10">
         <p className="font-mono text-[11px] uppercase tracking-[0.3em] text-white/40">
-          Names from sodinfotech.com/clients
+          Sectors served
         </p>
-        <h2 className="mt-4 font-clash text-5xl text-white">On the roster</h2>
-        <ul className="mt-12 columns-1 gap-x-16 text-[17px] leading-8 text-white/70 sm:columns-2 lg:columns-3">
-          {clients.map((c) => (
-            <li key={c} className="break-inside-avoid">
-              {c}
-            </li>
-          ))}
-        </ul>
+        <h2 className="mt-4 font-clash text-5xl text-white">The work, by industry</h2>
+        <p className="mt-6 max-w-xl text-white/60">{regionsLine}</p>
+        <p className="mt-3 font-mono text-[11px] uppercase tracking-[0.22em] text-white/40">
+          {partners.map((p) => p.name).join(" · ")}
+        </p>
+        <p className="mt-10 font-clash text-2xl text-[#00adef]">{clientNote}</p>
       </section>
 
       <section className="relative overflow-hidden border-t border-white/10">
@@ -220,10 +220,10 @@ export function Concept1() {
         />
         <div className="relative px-5 py-28 md:px-10">
           <h2 className="max-w-[16ch] font-clash text-5xl text-white md:text-7xl">
-            Write to Meydan.
+            Write to us.
           </h2>
           <p className="mt-6 max-w-md text-white/65">
-            {offices[0].address}
+            {offices.map((o) => `${o.city}, ${o.country}`).join(" · ")}
           </p>
           <p className="mt-3 max-w-md text-sm text-white/50">
             Enquiry goes to SOD Support. Use the chat button if you would rather
@@ -241,12 +241,16 @@ export function Concept1() {
       <footer className="border-t border-white/10 px-5 py-10 font-mono text-[11px] uppercase tracking-[0.18em] text-white/40 md:px-10">
         <div className="flex flex-col gap-4 md:flex-row md:justify-between">
           <span>
-            {brand.name} · sister company {brand.threePro.legal}
+            {brand.name} · {regionsLine}
           </span>
           <span>
             <Link href="/">Index</Link>
             {" / "}
             <Link href="/concept-2">02</Link>
+            {" / "}
+            <Link href="/concept-2b">02b</Link>
+            {" / "}
+            <Link href="/concept-2c">02c</Link>
             {" / "}
             <Link href="/concept-3">03</Link>
           </span>

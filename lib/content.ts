@@ -1,9 +1,11 @@
 /**
- * Copy and facts from sodinfotech.com, 3pro.cloud, erp.sodraqam.com, and
- * SOD directors (Anas / Ragesh). Nothing invented: stats, addresses, and
- * client names are as published. The three SOD products are SOD Raqam,
- * Expert Medico, and SOD EduPlus. Raqam W.L.L. on the clients page is a
- * different organisation and is omitted from the client strip.
+ * Copy and facts from sodinfotech.com, erp.sodraqam.com, and SOD directors
+ * (Anas / Ragesh). Nothing invented: stats and addresses as published.
+ * The three SOD products are SOD Raqam, Expert Medico, and SOD EduPlus.
+ *
+ * Ragesh (Dec 2026): do not feature Meydan Free Zone; do not describe any
+ * firm as a sister company or present separately registered companies as
+ * one group; proof is sectors served, not client names or logos.
  */
 
 export const brand = {
@@ -12,13 +14,6 @@ export const brand = {
   domain: "sodinfotech.ae",
   liveSite: "https://sodinfotech.com",
   email: "info@sodinfotech.com",
-  threePro: {
-    name: "3PRO Technologies",
-    legal: "Three Pro Technologies W.L.L.",
-    url: "https://3pro.cloud",
-    email: "info@3pro.cloud",
-    tagline: "Clear thinking makes a bright future.",
-  },
   logo: {
     mark: "/brand/sod-mark.png",
     wordmark: "/brand/sod-wordmark.png",
@@ -27,24 +22,18 @@ export const brand = {
   },
 } as const;
 
+/** Regions SOD operates in, with partners — not a group structure. */
+export const regions = ["UAE", "Qatar", "India", "GCC"] as const;
+
+export const regionsLine =
+  "SOD operates across the UAE, Qatar, India and the wider GCC, together with its partners.";
+
+export const clientNote = "Client references available on request.";
+
 export const offices = [
-  {
-    city: "Dubai",
-    country: "UAE",
-    address: "Meydan Grandstand, 6th Floor, Meydan Road, Nad Al Sheba, Dubai, UAE",
-  },
-  {
-    city: "Doha",
-    country: "Qatar",
-    address: "Building No 43, Street 46, Zone 46, Doha, Qatar",
-    note: "3PRO office listing on 3pro.cloud also reads Zone 56.",
-  },
-  {
-    city: "Kochi",
-    country: "India",
-    address:
-      "Jigsaw, Kandamkulathy Towers, MG Road, Ernakulam, Near Maharajas Metro Station, 682011",
-  },
+  { city: "Dubai", country: "UAE" },
+  { city: "Doha", country: "Qatar" },
+  { city: "Kochi", country: "India" },
 ] as const;
 
 export const stats = [
@@ -55,7 +44,6 @@ export const stats = [
   { value: "24/7", label: "Support coverage", source: "sodinfotech.com" },
   { value: "50+", label: "Certified experts", source: "sodinfotech.com/odoo-development" },
   { value: "300+", label: "Cloud migrations", source: "sodinfotech.com/odoo-development" },
-  { value: "2,500+", label: "Users on 3PRO monthly support", source: "3pro.cloud" },
 ] as const;
 
 export const services = [
@@ -77,12 +65,12 @@ export const services = [
   {
     id: "ai",
     title: "AI, RPA and automation",
-    body: "Business process automation, RPA, predictive analytics, and AI features inside the systems people already use. 3PRO in Doha runs the same automation brief for Qatar.",
+    body: "Business process automation, RPA, predictive analytics, and AI features inside the systems people already use.",
   },
   {
     id: "infra",
     title: "IT infrastructure & cloud",
-    body: "Network, cloud (public / private / hybrid), IT portfolio assessment, and 24/7 support. 3PRO’s managed desk covers 2,500+ users a month from Doha.",
+    body: "Network, cloud (public / private / hybrid), IT portfolio assessment, and 24/7 support.",
   },
   {
     id: "security",
@@ -97,7 +85,7 @@ export const services = [
   {
     id: "digitisation",
     title: "Digitisation",
-    body: "Paper to a controlled archive. 3PRO’s digitisation desk is built for Doha offices still drowning in filing rooms.",
+    body: "Paper to a controlled archive — so the filing room is not the system of record.",
   },
 ] as const;
 
@@ -107,7 +95,7 @@ export const products = [
     name: "SOD Raqam",
     kicker: "Cloud ERP · SOD product · v1.0.0",
     summary:
-      "SOD’s own PHP/Laravel cloud ERP, named by the directors in October 2026. Dashboards, master data, and multi-business-domain support so one system can run different industries. Live for clients in Qatar, including a 3PRO instance. Public login at erp.sodraqam.com. An Employee Self Service app, Raqam Go, is in design.",
+      "SOD’s own PHP/Laravel cloud ERP, named by the directors in October 2026. Dashboards, master data, and multi-business-domain support so one system can run different industries. Public login at erp.sodraqam.com. An Employee Self Service app, Raqam Go, is in design.",
     modules: [
       "Dashboards and master data",
       "Multi-business-domain (industry-agnostic)",
@@ -152,36 +140,40 @@ export const products = [
   },
 ] as const;
 
+/**
+ * Sectors named on sodinfotech.com and the Dubai Odoo page.
+ * No client names or logos.
+ */
 export const industries = [
+  {
+    name: "Education",
+    note: "SOD EduPlus: admissions, academics, fees, HR, parent/staff app.",
+    image: "/stills/education.jpg",
+  },
+  {
+    name: "Healthcare",
+    note: "Expert Medico plus Odoo for the clinic back office.",
+    image: "/stills/healthcare.jpg",
+  },
+  {
+    name: "Manufacturing & trading",
+    note: "Production, barcode stock, supplier portals. Trading & distribution on the Dubai Odoo page.",
+    image: "/stills/manufacturing.jpg",
+  },
+  {
+    name: "Construction & projects",
+    note: "Job cost vs budget, labour, progress billing.",
+    image: "/stills/logistics.jpg",
+  },
   {
     name: "Real estate & property",
     note: "Lease tracking, commissions, RERA / DLD reporting.",
     image: "/media/dubai-skyline.jpg",
   },
   {
-    name: "Healthcare & clinics",
-    note: "Expert Medico plus Odoo for the back office.",
-    image: "/stills/healthcare.jpg",
-  },
-  {
-    name: "Education",
-    note: "SOD EduPlus for admissions, academics, fees, HR.",
-    image: "/stills/education.jpg",
-  },
-  {
-    name: "Manufacturing & trading",
-    note: "Production, barcode stock, supplier portals.",
-    image: "/stills/manufacturing.jpg",
-  },
-  {
     name: "Retail & e-commerce",
     note: "POS, inventory, storefront on one ledger.",
     image: "/stills/retail.jpg",
-  },
-  {
-    name: "Construction & contracting",
-    note: "Job cost vs budget, labour, progress billing.",
-    image: "/stills/logistics.jpg",
   },
   {
     name: "Banking & finance",
@@ -228,48 +220,11 @@ export const process = [
   },
 ] as const;
 
-/** Client names taken from image filenames on sodinfotech.com/clients. */
-export const clients = [
-  "Gulf Crown, Qatar",
-  "Niceenergy, Qatar",
-  "Qatar Equestrian Club",
-  "Q-span",
-  "Metro Cargo",
-  "Yamco Autotech",
-  "Fohmics",
-  "Marina Sail and Style",
-  "Bluesprings Dental Clinic, Kerala",
-  "Grewal & Partners Inc",
-  "Punjabi Chaap Corner, Canada",
-  "Abhishek Realtor, Canada",
-  "Chris Lamanil, Canada",
-  "Samson Antony Realtor",
-] as const;
-
 export const partners = [
   { name: "AWS", src: null },
   { name: "Microsoft Azure", src: null },
   { name: "Google Cloud", src: null },
   { name: "Microsoft 365", src: null },
-] as const;
-
-export const threeProServices = [
-  {
-    title: "IT infrastructure services and support",
-    body: "Advice, assessment, implementation and support. Desktop, server, networking. 2,500+ users on monthly support.",
-  },
-  {
-    title: "Business process automation",
-    body: "Accuracy, visibility, compliance. CRM, ERP and industry software, chosen and wired in — not dropped on a share drive.",
-  },
-  {
-    title: "Digital media & marketing",
-    body: "Campaigns, social, SEO. Listed on 3pro.cloud as a core line.",
-  },
-  {
-    title: "Cloud strategy & IT portfolio",
-    body: "Virtualisation, mobility, disaster readiness, and an honest look at what the current stack is actually costing.",
-  },
 ] as const;
 
 export const concepts = [
@@ -281,6 +236,8 @@ export const concepts = [
     lede: "A warehouse-lit lattice of ERP blocks and a real circuit board. Dark, industrial, no glow.",
     video: "/media/server-room",
     poster: "/media/server-room.jpg",
+    hasWebm: true,
+    family: "core",
   },
   {
     href: "/concept-2",
@@ -290,6 +247,30 @@ export const concepts = [
     lede: "Dunes, Burj Khalifa, copper type. Scroll writes the UAE story over real Gulf footage.",
     video: "/media/dubai-downtown",
     poster: "/media/dubai-downtown.jpg",
+    hasWebm: true,
+    family: "desert",
+  },
+  {
+    href: "/concept-2b",
+    n: "02b",
+    slug: "desert-night",
+    title: "Night Copper",
+    lede: "Same family, after dark: neon-copper data lines traced over a live Dubai skyline.",
+    video: "/media/dubai-downtown",
+    poster: "/media/dubai-downtown.jpg",
+    hasWebm: true,
+    family: "desert",
+  },
+  {
+    href: "/concept-2c",
+    n: "02c",
+    slug: "desert-dawn",
+    title: "Dawn Dune",
+    lede: "Same family, at first light: a shader dune and kinetic Arabic/English type.",
+    video: "/media/dunes",
+    poster: "/media/dunes.jpg",
+    hasWebm: true,
+    family: "desert",
   },
   {
     href: "/concept-3",
@@ -299,28 +280,40 @@ export const concepts = [
     lede: "Paper, ink, and pinned product frames. SOD Raqam, Expert Medico, SOD EduPlus — no chrome for chrome’s sake.",
     video: "/media/office",
     poster: "/media/office.jpg",
+    hasWebm: false,
+    family: "paper",
   },
 ] as const;
 
 export const heroCopy = {
   landing: {
     kicker: "sodinfotech.ae · not live yet",
-    title: "Three homepages for the UAE firm.",
-    body: "SOD Infotech already works from Meydan Grandstand, Doha and Kochi. These are three directions for the .ae site — SOD Raqam, Expert Medico, SOD EduPlus — written from the live sodinfotech.com, erp.sodraqam.com and 3pro.cloud pages, not from a slogan generator.",
+    title: "Homepage directions for the UAE firm.",
+    body: "Desert Futurism is the lead — with two more takes in the same family — plus Digital Core and Kinetic Minimal. SOD Raqam, Expert Medico, SOD EduPlus. Written from sodinfotech.com and erp.sodraqam.com, not from a slogan generator.",
   },
   c1: {
-    kicker: "Meydan Grandstand · 6th floor",
+    kicker: "UAE · Qatar · India · GCC",
     title: "Quote, stock, VAT and cash on one thread.",
     body: "SOD Infotech ships three of its own products: SOD Raqam (cloud ERP), Expert Medico (clinics), and SOD EduPlus (school ERP on Odoo). Odoo partner work sits beside that when a UAE firm wants the standard stack.",
   },
   c2: {
     kicker: "من دبي إلى الدوحة",
     title: "Built for how the Gulf actually closes the month.",
-    body: "FTA filings, DLD contracts, bilingual ledgers. SOD Raqam in Qatar, Expert Medico in clinics, SOD EduPlus in schools. A Dubai desk at Meydan, a Qatar sister company on 3pro.cloud.",
+    body: "FTA filings, DLD contracts, bilingual ledgers. SOD Raqam, Expert Medico, SOD EduPlus. SOD operates across the UAE, Qatar, India and the wider GCC, together with its partners.",
+  },
+  c2b: {
+    kicker: "دبي بعد الغروب",
+    title: "The city stays on. The books have to as well.",
+    body: "Night copper over a real Dubai aerial. Ledger lines, not neon for neon’s sake. SOD Raqam, Expert Medico, SOD EduPlus — run across the UAE, Qatar, India and the wider GCC, with partners.",
+  },
+  c2c: {
+    kicker: "من الرمال إلى الدفاتر",
+    title: "From the sand to the ledger.",
+    body: "Dawn on a real dune mesh, type in Arabic and English. SOD operates across the UAE, Qatar, India and the wider GCC, together with its partners.",
   },
   c3: {
     kicker: "Products in production",
     title: "Raqam. Medico. EduPlus.",
-    body: "Three SOD products: SOD Raqam, the house cloud ERP (v1.0.0, live in Qatar); Expert Medico for clinics; SOD EduPlus, the school ERP on Odoo, including a parent/staff app and a kindergarten edition in progress.",
+    body: "Three SOD products: SOD Raqam, the house cloud ERP (v1.0.0); Expert Medico for clinics; SOD EduPlus, the school ERP on Odoo, including a parent/staff app and a kindergarten edition in progress.",
   },
 } as const;

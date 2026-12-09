@@ -39,6 +39,17 @@ body {
   font-family: var(--font-mono);
 }
 
+.c2c-kinetic-en,
+.c2c-kinetic-ar {
+  position: absolute;
+  inset-inline: 0;
+  top: 0;
+  margin: 0;
+}
+.c2c-kinetic-ar {
+  text-align: right;
+}
+
 .c3-marquee {
   animation: c3-marquee 28s linear infinite;
 }

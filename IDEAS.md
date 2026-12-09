@@ -1,13 +1,13 @@
 # SOD Infotech UAE — three homepage concepts
 
-These are fully built directions for **sodinfotech.ae**, not wireframes. Copy and numbers come from [sodinfotech.com](https://sodinfotech.com), [erp.sodraqam.com](https://erp.sodraqam.com), [3pro.cloud](https://3pro.cloud), and SOD directors. Client names come from filenames on `/clients/` — **Raqam W.L.L. is omitted** so it is not confused with **SOD Raqam**. The three SOD products are **SOD Raqam**, **Expert Medico**, and **SOD EduPlus**.
+These are fully built directions for **sodinfotech.ae**, not wireframes. Copy and numbers come from [sodinfotech.com](https://sodinfotech.com), [erp.sodraqam.com](https://erp.sodraqam.com), and SOD directors. **Raqam W.L.L. is omitted** so it is not confused with **SOD Raqam**. The three SOD products are **SOD Raqam**, **Expert Medico**, and **SOD EduPlus**. Anas chose **Desert Futurism**; `/concept-2b` and `/concept-2c` are further takes in that family. Ragesh: do not feature Meydan Free Zone; do not call any firm a sister company; proof is sectors served plus “Client references available on request.”
 
 ---
 
 ## Shared rules (all three)
 
 - Real SOD wordmark (not redrawn). Brand blue `#00ADEF`.
-- UAE/GCC voice: Meydan, FTA, DLD, bilingual ledgers, 3PRO in Doha.
+- UAE/GCC voice: FTA, DLD, bilingual ledgers. SOD operates across the UAE, Qatar, India and the wider GCC, together with its partners.
 - No “Empower / Unlock / Seamless / Cutting-edge”. No purple blobs, no three glass cards, no rocket icons.
 - `prefers-reduced-motion`: posters instead of video, no Lenis, no GSAP, static 3D fallback.
 - Scale path for a full site: Services, Products, Industries, Case studies, About, Contact, `ar` RTL.
@@ -58,7 +58,7 @@ GSAP ScrollTrigger, real Dubai/dune/camel loops (Pexels skyline + dunes; Mixkit 
 
 ### What makes it unique
 
-A **film**, not a landing page. Dunes hold, then the Burj wipes in on scrub. Arabic sits in the hero without being decoration-only. 3PRO Doha has its own chapter. Industries are a horizontal filmstrip of SOD’s own photos.
+A **film**, not a landing page. Dunes hold, then the Burj wipes in on scrub. Arabic sits in the hero without being decoration-only. Sectors are a horizontal filmstrip of SOD’s own photos. Client names and logos stay off the page.
 
 ### Reference repos / techniques
 
@@ -132,7 +132,7 @@ Product pages keep the paper. Case studies are long-form like SOD’s Expert Med
 | `/products/eduplus` | SOD EduPlus (Odoo school ERP; kindergarten edition in progress) |
 | `/services/odoo` | sodinfotech.com/odoo-erp-dubai — partner practice, not a SOD-branded product |
 | `/industries/*` | Dubai Odoo industry list |
-| `/work` | clients page names only until there are written case studies |
+| `/work` | sectors served + “Client references available on request.” |
 | `/about` | about + mission/vision + 3PRO |
 | `/contact` | three offices + `info@sodinfotech.com` |
 | `/ar` | IBM Plex Sans Arabic, `dir=rtl` |

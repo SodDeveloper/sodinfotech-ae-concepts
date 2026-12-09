@@ -56,7 +56,7 @@ export const metadata: Metadata = {
   ),
   title: "SOD Infotech UAE — homepage concepts",
   description:
-    "Three homepage directions for sodinfotech.ae: Digital Core, Desert Futurism, and Kinetic Minimal. SOD Raqam, Expert Medico, SOD EduPlus for the UAE and GCC.",
+    "Homepage directions for sodinfotech.ae: Desert Futurism (plus Night Copper and Dawn Dune), Digital Core, and Kinetic Minimal. SOD Raqam, Expert Medico, SOD EduPlus.",
 };
 
 export default function RootLayout({ children }: LayoutProps<"/">) {
