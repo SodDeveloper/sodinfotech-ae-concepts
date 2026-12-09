@@ -60,3 +60,18 @@ body {
   background: #00adef;
   color: #041018;
 }
+
+/*
+  Odoo im_livechat (channel 1, SOD Support). Keep it off the fixed concept
+  headers (z-40) and give the button a little room at the bottom-right.
+*/
+body {
+  padding-bottom: 5.5rem;
+}
+
+#o-livechat-root,
+.o-livechat-root,
+.o-livechat-LiveChatButton,
+iframe.o-livechat-LivechatButton {
+  z-index: 45 !important;
+}

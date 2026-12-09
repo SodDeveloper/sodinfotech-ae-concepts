@@ -4,10 +4,9 @@ import { useEffect, useRef } from "react";
 import Link from "next/link";
 import Lenis from "lenis";
 import { SiteChrome } from "@/components/nav/SiteChrome";
-import { MagneticLink } from "./MagneticLink";
 import { PublicImg } from "@/components/media/PublicImg";
+import { EnquiryForm } from "@/components/enquiry/EnquiryForm";
 import {
-  brand,
   clients,
   heroCopy,
   industries,
@@ -191,12 +190,16 @@ export function Concept3() {
       <section className="border-t border-neutral-300 px-5 py-28 md:px-12">
         <h2 className="font-serif text-6xl md:text-8xl">Write to us.</h2>
         <p className="mt-6 max-w-md text-neutral-600">{offices[0].address}</p>
-        <MagneticLink
-          href={`mailto:${brand.email}`}
-          className="mt-10 inline-block font-serif text-4xl text-[#00adef] transition-transform duration-200 will-change-transform"
-        >
-          {brand.email}
-        </MagneticLink>
+        <p className="mt-3 max-w-md text-sm text-neutral-500">
+          Enquiry goes to SOD Support. Use the chat button if you would rather
+          talk now.
+        </p>
+        <div className="mt-2 max-w-2xl">
+          <EnquiryForm
+            tone="paper"
+            page={{ concept: "kinetic-minimal", path: "/concept-3/" }}
+          />
+        </div>
       </section>
 
       <footer className="border-t border-neutral-300 px-5 py-8 text-[12px] text-neutral-500 md:px-12">

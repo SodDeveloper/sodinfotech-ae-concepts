@@ -3,6 +3,7 @@
 import Link from "next/link";
 import { Logo } from "@/components/brand/Logo";
 import { VideoLoop } from "@/components/media/VideoLoop";
+import { EnquiryForm } from "@/components/enquiry/EnquiryForm";
 import { brand, concepts, heroCopy, offices } from "@/lib/content";
 
 export function Landing() {
@@ -54,6 +55,17 @@ export function Landing() {
           </Link>
         ))}
       </div>
+
+      <section className="border-t border-white/10 px-5 py-16 md:px-8">
+        <h2 className="font-clash text-4xl md:text-5xl">Write to Meydan.</h2>
+        <p className="mt-4 max-w-md text-sm text-white/55">
+          Enquiry goes to SOD Support. Use the chat button if you would rather
+          talk now.
+        </p>
+        <div className="max-w-2xl">
+          <EnquiryForm tone="dark" page={{ concept: "index", path: "/" }} />
+        </div>
+      </section>
 
       <footer className="grid gap-6 px-5 py-12 text-sm text-white/50 md:grid-cols-3 md:px-8">
         {offices.map((o) => (

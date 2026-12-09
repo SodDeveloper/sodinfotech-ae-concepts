@@ -8,6 +8,7 @@ import {
   Syne,
 } from "next/font/google";
 import { fontFaceCss } from "@/lib/paths";
+import { OdooLiveChat } from "@/components/chat/OdooLiveChat";
 import "./globals.css";
 
 const syne = Syne({
@@ -67,6 +68,7 @@ export default function RootLayout({ children }: LayoutProps<"/">) {
       <body className="min-h-full">
         <style dangerouslySetInnerHTML={{ __html: fontFaceCss() }} />
         {children}
+        <OdooLiveChat />
       </body>
     </html>
   );

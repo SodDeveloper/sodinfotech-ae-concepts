@@ -7,6 +7,7 @@ import { ScrollTrigger } from "gsap/ScrollTrigger";
 import { SiteChrome } from "@/components/nav/SiteChrome";
 import { VideoLoop } from "@/components/media/VideoLoop";
 import { PublicImg } from "@/components/media/PublicImg";
+import { EnquiryForm } from "@/components/enquiry/EnquiryForm";
 import { DataLines } from "./DataLines";
 import {
   brand,
@@ -293,12 +294,16 @@ export function Concept2() {
             Nad Al Sheba.
           </h2>
           <p className="mt-6 max-w-md">{offices[0].address}</p>
-          <a
-            href={`mailto:${brand.email}`}
-            className="mt-8 inline-block font-news text-3xl text-[#e8c48a]"
-          >
-            {brand.email}
-          </a>
+          <p className="mt-3 max-w-md text-sm text-[#f3e6d0]/65">
+            Enquiry goes to SOD Support. Use the chat button if you would rather
+            talk now.
+          </p>
+          <div className="mt-4 max-w-2xl">
+            <EnquiryForm
+              tone="sand"
+              page={{ concept: "desert-futurism", path: "/concept-2/" }}
+            />
+          </div>
         </div>
       </section>
 

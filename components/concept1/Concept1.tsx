@@ -5,6 +5,7 @@ import Link from "next/link";
 import { SiteChrome } from "@/components/nav/SiteChrome";
 import { VideoLoop } from "@/components/media/VideoLoop";
 import { PublicImg } from "@/components/media/PublicImg";
+import { EnquiryForm } from "@/components/enquiry/EnquiryForm";
 import { publicPath } from "@/lib/paths";
 import {
   clients,
@@ -224,12 +225,16 @@ export function Concept1() {
           <p className="mt-6 max-w-md text-white/65">
             {offices[0].address}
           </p>
-          <a
-            href={`mailto:${brand.email}`}
-            className="mt-10 inline-block font-clash text-3xl text-[#00adef] underline-offset-8 hover:underline"
-          >
-            {brand.email}
-          </a>
+          <p className="mt-3 max-w-md text-sm text-white/50">
+            Enquiry goes to SOD Support. Use the chat button if you would rather
+            talk now.
+          </p>
+          <div className="mt-4 max-w-2xl">
+            <EnquiryForm
+              tone="dark"
+              page={{ concept: "digital-core", path: "/concept-1/" }}
+            />
+          </div>
         </div>
       </section>
 
