@@ -1,0 +1,62 @@
+@import "tailwindcss";
+@import "lenis/dist/lenis.css";
+
+@theme inline {
+  --font-clash: "Clash Display", "Syne", sans-serif;
+  --font-satoshi: "Satoshi", "Switzer", sans-serif;
+  --font-switzer: "Switzer", sans-serif;
+  --font-serif: var(--font-instrument-serif), "Times New Roman", serif;
+  --font-news: var(--font-newsreader), "Times New Roman", serif;
+  --font-arabic: var(--font-ibm-arabic), sans-serif;
+  --font-mono: var(--font-ibm-mono), ui-monospace, monospace;
+  --font-sans: var(--font-instrument-sans), "Satoshi", system-ui, sans-serif;
+}
+
+html,
+body {
+  min-height: 100%;
+}
+
+body {
+  font-family: var(--font-satoshi), var(--font-switzer), system-ui, sans-serif;
+  background: #0b0c0e;
+  color: #f4f4f4;
+}
+
+.font-clash {
+  font-family: var(--font-clash);
+}
+.font-serif {
+  font-family: var(--font-serif);
+}
+.font-news {
+  font-family: var(--font-news);
+}
+.font-arabic {
+  font-family: var(--font-arabic);
+}
+.font-mono {
+  font-family: var(--font-mono);
+}
+
+.c3-marquee {
+  animation: c3-marquee 28s linear infinite;
+}
+@media (prefers-reduced-motion: reduce) {
+  .c3-marquee {
+    animation: none;
+  }
+}
+@keyframes c3-marquee {
+  from {
+    transform: translateX(0);
+  }
+  to {
+    transform: translateX(-50%);
+  }
+}
+
+::selection {
+  background: #00adef;
+  color: #041018;
+}
