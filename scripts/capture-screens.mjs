@@ -14,9 +14,11 @@ const browser = await puppeteer.launch({
 });
 
 const shots = [
+  { route: "/", name: "landing", scroll: 0.22 },
   { route: "/concept-1/", name: "c1-hero", scroll: 0 },
   { route: "/concept-1/", name: "c1-mid", scroll: 0.32 },
   { route: "/concept-2/", name: "c2-hero", scroll: 0 },
+  { route: "/concept-2/", name: "c2-skyline", pin: 0.6 },
   { route: "/concept-2/", name: "c2-mid", scroll: 0.38 },
   { route: "/concept-3/", name: "c3-hero", scroll: 0 },
   { route: "/concept-3/", name: "c3-mid", scroll: 0.35 },
@@ -36,7 +38,15 @@ for (const vp of viewports) {
     const url = `${origin}${basePath}${shot.route}`;
     await page.goto(url, { waitUntil: "domcontentloaded" });
     await new Promise((r) => setTimeout(r, 3500));
-    if (shot.scroll > 0) {
+    if (shot.pin) {
+      await page.evaluate((p) => {
+        const pin = document.querySelector(".c2-hero-pin");
+        if (!pin) return;
+        const top = pin.getBoundingClientRect().top + window.scrollY;
+        window.scrollTo(0, top + pin.offsetHeight * p);
+      }, shot.pin);
+      await new Promise((r) => setTimeout(r, 1400));
+    } else if (shot.scroll > 0) {
       await page.evaluate((p) => {
         const max = document.documentElement.scrollHeight - window.innerHeight;
         window.scrollTo(0, Math.max(0, max * p));
