@@ -15,17 +15,29 @@ No proprietary award-site code was copied. Techniques (scroll-scrubbed video, Le
 
 ---
 
+## Video licences (checked 9 Dec 2026)
+
+[Mixkit](https://mixkit.co/license/) publishes **two** stock-video licences. The clip page is the source of truth (`data-license` on the download control):
+
+- **Mixkit License / `videoFree`** — free commercial use, no attribution required. Keep.
+- **Mixkit Restricted License / `videoRestricted`** — not allowed for this demo or a commercial sodinfotech.ae site. Do not use.
+
+[Pexels License](https://www.pexels.com/license/) is free commercial use, no attribution required.
+
+Every Mixkit clip that was in `public/media` was checked against its Mixkit page. Restricted clips were replaced with Pexels or deleted. A curated library was not present under `/cursor/stores/bot`.
+
 ## Video (compressed H.264 + optional WebM, posters)
 
 | File stem | Original | License | Credit / notes |
 |---|---|---|---|
-| `public/media/dubai-downtown` | [Mixkit 30991 — Aerial view of Dubai downtown](https://mixkit.co/free-stock-video/aerial-view-of-dubai-downtown-30991/) | [Mixkit License](https://mixkit.co/license/) (free commercial, no attribution required) | Night aerial, Burj Khalifa / fountain. ~5s, 720p. |
-| `public/media/dubai-traffic` | [Mixkit 28600 — Aerial view of Dubai city traffic](https://mixkit.co/free-stock-video/aerial-view-of-dubai-city-traffic-28600/) | Mixkit License | Daytime freeway + skyline. |
-| `public/media/server-room` | [Mixkit 7866 — Inside a server room](https://mixkit.co/free-stock-video/inside-a-server-room-7866/) | Mixkit License | Data-centre aisle. |
-| `public/media/office` | [Mixkit 914 — Open office space](https://mixkit.co/free-stock-video/office/) | Mixkit License | People at desks. |
-| `public/media/desert-camels` | [Mixkit 4285 — Camels walking in the desert](https://mixkit.co/free-stock-video/desert/) | Mixkit License | GCC landscape, not a skyline plate. |
-| `public/media/dubai-skyline` | [Pexels 5108272 — The skyline of the city of Dubai](https://www.pexels.com/video/the-skyline-of-the-city-of-dubai-5108272/) | [Pexels License](https://www.pexels.com/license/) | Credit: AlRab M.R. Daytime Burj Khalifa. |
+| `public/media/dubai-downtown` | [Pexels 35027116 — Stunning Aerial Night View of Dubai Skyscrapers](https://www.pexels.com/video/stunning-aerial-night-view-of-dubai-skyscrapers-35027116/) | [Pexels License](https://www.pexels.com/license/) | Magda Ehlers. Night aerial, Downtown Dubai. Replaced Mixkit 30991 (Restricted). ~5s, 720p. |
+| `public/media/server-room` | [Pexels 7140928 — Close Up of a CPU](https://www.pexels.com/video/close-up-of-a-cpu-7140928/) | Pexels License | MrColo. Dark data-centre rack LEDs. Replaced Mixkit 7866 (Restricted). ~5s, 720p. |
+| `public/media/office` | [Mixkit 914 — People working in an open office space](https://mixkit.co/free-stock-video/people-working-in-an-open-office-space-914/) | [Mixkit License](https://mixkit.co/license/) (`videoFree`) | People at desks. Confirmed Mixkit License, not Restricted. |
+| `public/media/desert-camels` | [Mixkit 4285 — Camels walking in the desert](https://mixkit.co/free-stock-video/camels-walking-in-the-desert-4285/) | Mixkit License (`videoFree`) | GCC landscape, not a skyline plate. Confirmed Mixkit License, not Restricted. |
+| `public/media/dubai-skyline` | [Pexels 5108272 — The skyline of the city of Dubai](https://www.pexels.com/video/the-skyline-of-the-city-of-dubai-5108272/) | Pexels License | Credit: AlRab M.R. Daytime Burj Khalifa. |
 | `public/media/dunes` | [Pexels 8865366 — Sand dunes in Dubai](https://www.pexels.com/video/sand-dunes-in-dubai-8865366/) | Pexels License | Credit: MART PRODUCTION. Trimmed and scaled to 1280px. |
+
+**Removed (Restricted, unused):** Mixkit 28600 — Aerial view of Dubai city traffic. Files deleted; do not re-add.
 
 Each stem has `.mp4`, `.jpg` poster, and (where noted in code) `.webm`. All encodes are under 4 MB. Videos lazy-play via IntersectionObserver and pause off-screen. `prefers-reduced-motion: reduce` shows the poster only.
 
@@ -103,10 +115,10 @@ Files: `public/fonts/*.woff2` (Fontshare) and `next/font` (Google).
 
 ### Footage
 
-- Pexels: more Abu Dhabi Corniche, Dubai Marina dusk, Meydan racecourse, clinic interiors (search “Dubai office”, “Abu Dhabi skyline”).
+- Pexels: more Abu Dhabi Corniche, Dubai Marina dusk, Meydan racecourse, clinic interiors (search “Dubai office”, “Abu Dhabi skyline”). Check each clip is Pexels License (they all are) and human-shot.
 - Coverr Dubai collection — confirm each clip is **human-shot**, not Coverr AI Studio.
 - Pixabay video 133672 (vertical UAE dunes) for mobile stories.
-- Mixkit datacenter hallway set (long rack push-ins) for Digital Core chapter films.
+- Pexels data-centre / rack LED clips for Digital Core chapter films. **Do not** pull Mixkit Dubai skyline or Mixkit datacentre clips without checking the page — many are Mixkit Restricted.
 
 ### 3D / lookdev
 

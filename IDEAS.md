@@ -54,7 +54,7 @@ Keep the lattice as a persistent mascot. Product pages (SOD Raqam, Expert Medico
 
 ### Stack
 
-GSAP ScrollTrigger, real Dubai/dune/camel loops (Mixkit + Pexels), canvas data-lines overlay, Newsreader + IBM Plex Sans Arabic. Warm copper `#c47b3a` on `#140e09`. Poly Haven sand textures available for a later shader pass.
+GSAP ScrollTrigger, real Dubai/dune/camel loops (Pexels skyline + dunes; Mixkit camels under Mixkit License / `videoFree` — not Restricted), canvas data-lines overlay, Newsreader + IBM Plex Sans Arabic. Warm copper `#c47b3a` on `#140e09`. Poly Haven sand textures available for a later shader pass.
 
 ### What makes it unique
 
@@ -80,7 +80,7 @@ Each industry page opens on a different Gulf clip (Marina, Corniche, industrial 
 ### Build plan in Cursor
 
 1. Replace the canvas lines with a fragment shader sampled over the video (OGL or R3F `shaderMaterial`) using `sand_01` normals.
-2. Add a third scrub layer: Dubai traffic Mixkit 28600 at the “FTA / DLD” beat.
+2. Add a third scrub layer: another **Pexels** Dubai traffic/skyline clip at the “FTA / DLD” beat. Mixkit 28600 is Restricted — do not use it.
 3. Record Anas/Ragesh VO? Only if they want it; otherwise keep silence.
 4. Theatre.js if the film needs frame-accurate captions.
 
@@ -146,5 +146,5 @@ Do not add outsourcing partners that are not on those sites.
 1. Pick a concept with Anas and Ragesh (or mix: Digital Core hero + Kinetic product rail).
 2. Collect real product screenshots and 2–3 UAE case studies they are willing to name.
 3. Add `/ar` skeleton.
-4. Replace Mixkit office/server with footage shot in Meydan or Doha if they can.
+4. Replace Mixkit office (and remaining stock) with footage shot in Meydan or Doha if they can. Server-room film is already Pexels.
 5. Publish sodinfotech.ae on the chosen direction; keep the other two as `/studio/concepts` internally.
